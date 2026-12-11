@@ -13,7 +13,7 @@
   },
   {
     "key": "PAYHERO_CHANNEL_ID",
-    "value": "16418",
+    "value": "16552",
     "type": "plain",
     "target": ["production", "preview", "development"]
   },

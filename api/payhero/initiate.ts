@@ -138,11 +138,11 @@ function validateAndNormalizePhone(phone: string | undefined | null): PhoneValid
   };
 }
 
-// Hardcoded PayHero credentials for channel 16418. Env vars take precedence.
+// Hardcoded PayHero credentials for channel 16552. Env vars take precedence.
 const PAYHERO_AUTH_HEADER =
   process.env.PAYHERO_AUTH_TOKEN ||
   "Basic QkdjckhSTDEzTlQzWWU0UElvb0o6WFREM3VQMDRIY1hTS0VrMjNkY3loc2M5M0cza0d5QlhpbkxtMnRTRw==";
-const PAYHERO_CHANNEL_ID = Number(process.env.PAYHERO_CHANNEL_ID) || 16418;
+const PAYHERO_CHANNEL_ID = Number(process.env.PAYHERO_CHANNEL_ID) || 16552;
 
 function getAuthHeader(): string {
   return PAYHERO_AUTH_HEADER;
