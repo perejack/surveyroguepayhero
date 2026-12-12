@@ -4,7 +4,7 @@ const corsHeaders: Record<string, string> = {
   "Access-Control-Allow-Headers": "Content-Type, Authorization",
 };
 
-const PAYHERO_BASE_URL = "https://api.finoq.africa";
+const PAYHERO_BASE_URL = "https://backend.payhero.co.ke";
 
 function parseBody(req: { body?: unknown }): Record<string, unknown> {
   const raw = req.body;
