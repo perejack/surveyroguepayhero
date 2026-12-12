@@ -8,6 +8,15 @@ const PAYHERO_BASE_URL = "https://api.finoq.africa";
 
 function parseBody(req: { body?: unknown }): Record<string, unknown> {
   const raw = req.body;
+  // Handle Buffer (Vercel serverless runtime delivers raw body as Buffer)
+  if (raw && typeof raw === "object" && Buffer.isBuffer(raw)) {
+    try {
+      const parsed = JSON.parse(raw.toString("utf-8"));
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed as Record<string, unknown>;
+    } catch {
+      return {};
+    }
+  }
   if (raw && typeof raw === "object" && !Array.isArray(raw)) {
     return raw as Record<string, unknown>;
   }
