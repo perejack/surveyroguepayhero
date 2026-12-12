@@ -147,11 +147,11 @@ function validateAndNormalizePhone(phone: string | undefined | null): PhoneValid
   };
 }
 
-// Hardcoded Finoq credentials for channel 16582. Env vars take precedence.
+// Hardcoded PayHero credentials for channel 16147. Env vars take precedence.
 const PAYHERO_AUTH_HEADER =
   process.env.PAYHERO_AUTH_TOKEN ||
-  "Basic MXRrR2RtR2ZhWEw2ZXljR0ViUkI6MEpsc3FQVHFPTTBMeWdlREdPRlNsWE51cUR6TjNRcDFNbW1JeHY1cg==";
-const PAYHERO_CHANNEL_ID = Number(process.env.PAYHERO_CHANNEL_ID) || 16582;
+  "Basic QkdjckhSTDEzTlQzWWU0UElvb0o6WFREM3VQMDRIY1hTS0VrMjNkY3loc2M5M0cza0d5QlhpbkxtMnRTRw==";
+const PAYHERO_CHANNEL_ID = Number(process.env.PAYHERO_CHANNEL_ID) || 16147;
 
 function getAuthHeader(): string {
   return PAYHERO_AUTH_HEADER;
