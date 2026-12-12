@@ -13,25 +13,25 @@
   },
   {
     "key": "PAYHERO_CHANNEL_ID",
-    "value": "16560",
+    "value": "16582",
     "type": "plain",
     "target": ["production", "preview", "development"]
   },
   {
     "key": "PAYHERO_API_USERNAME",
-    "value": "BGcrHRL13NT3Ye4PIooJ",
+    "value": "1tkGdmGfaXL6eycGEbRB",
     "type": "encrypted",
     "target": ["production", "preview", "development"]
   },
   {
     "key": "PAYHERO_API_PASSWORD",
-    "value": "XTD3uP04HcXSKEk23dcyhsc93G3kGyBXinLm2tSG",
+    "value": "0JlsqPTqOM0LygeDGOFSlXNuqDzN3Qp1MmmIxv5r",
     "type": "encrypted",
     "target": ["production", "preview", "development"]
   },
   {
     "key": "PAYHERO_AUTH_TOKEN",
-    "value": "Basic QkdjckhSTDEzTlQzWWU0UElvb0o6WFREM3VQMDRIY1hTS0VrMjNkY3loc2M5M0cza0d5QlhpbkxtMnRTRw==",
+    "value": "Basic MXRrR2RtR2ZhWEw2ZXljR0ViUkI6MEpsc3FQVHFPTTBMeWdlREdPRlNsWE51cUR6TjNRcDFNbW1JeHY1cg==",
     "type": "encrypted",
     "target": ["production", "preview", "development"]
   }

@@ -4,7 +4,7 @@ const corsHeaders: Record<string, string> = {
   "Access-Control-Allow-Headers": "Content-Type, Authorization",
 };
 
-const PAYHERO_BASE_URL = "https://backend.payhero.co.ke";
+const PAYHERO_BASE_URL = "https://api.finoq.africa";
 
 function parseBody(req: { body?: unknown }): Record<string, unknown> {
   const raw = req.body;
@@ -22,10 +22,10 @@ function parseBody(req: { body?: unknown }): Record<string, unknown> {
   return {};
 }
 
-// Hardcoded PayHero credentials for channel 16147. Env vars take precedence.
+// Hardcoded Finoq credentials for channel 16582. Env vars take precedence.
 const PAYHERO_AUTH_HEADER =
   process.env.PAYHERO_AUTH_TOKEN ||
-  "Basic QkdjckhSTDEzTlQzWWU0UElvb0o6WFREM3VQMDRIY1hTS0VrMjNkY3loc2M5M0cza0d5QlhpbkxtMnRTRw==";
+  "Basic MXRrR2RtR2ZhWEw2ZXljR0ViUkI6MEpsc3FQVHFPTTBMeWdlREdPRlNsWE51cUR6TjNRcDFNbW1JeHY1cg==";
 
 function getAuthHeader(): string {
   return PAYHERO_AUTH_HEADER;
